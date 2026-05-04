@@ -12,6 +12,6 @@ class StudentForm(forms.ModelForm):
         return age
     def clean_email(self):
         email = self.cleaned_data.get('email')
-        if not email.endswith('@example.com'):
+        if not email.endswith('@gmail.com'):
             raise forms.ValidationError("Email must be from the domain '@example.com'.")
         return email
