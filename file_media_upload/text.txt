@@ -1,0 +1,3 @@
+Required Packages
+
+pip install pillow -> package for file upload and view.
